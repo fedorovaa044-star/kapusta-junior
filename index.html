@@ -1,0 +1,80 @@
+<!doctype html><html lang="ru"><meta name="viewport" content="width=device-width,initial-scale=1"><meta charset=utf-8><title>Розыгрыш · Kapusta Junior</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1220px;padding:0 4vw;background:#fffbf5;color:#341e24;font:16px Arial;--red:#cf1128}header,section,li,footer{display:flex;align-items:center;justify-content:space-between}header{height:74px;border-bottom:1px solid #ecded3}strong,h1,h2{letter-spacing:-.05em;margin:0}strong{font:bold italic 26px Arial;color:var(--red)}small,footer,aside{color:#816d68;font-size:14px}main{display:grid;grid-template-columns:56% 44%;align-items:center;min-height:calc(100vh - 80px);padding:24px 0}article{text-align:center}h1{font:bold italic clamp(38px,4vw,62px) Arial;letter-spacing:-.065em;color:var(--red)}p{margin:10px 0 0}#rim{position:relative;width:min(58vh,40vw,550px);aspect-ratio:1;margin:38px auto 24px;border-radius:50%;background:conic-gradient(#ffe197,#fff2c2,#d79339,#ffedb9,#f4b655,#fff3c8,#ce8427,#ffe197);box-shadow:0 5px #bf7625,0 13px 25px #87451032,inset 0 0 0 3px #ffe6ad}
+canvas{position:absolute;width:93%;left:3.5%;top:3.5%;border-radius:50%}#rim:before{content:'';position:absolute;inset:3.5%;border-radius:50%;box-shadow:inset 0 0 26px #64250466;z-index:1}#rim:after{content:'✦';position:absolute;inset:40%;border-radius:50%;background:radial-gradient(circle,#ec2434 20%,#ae0014 47%,#ffe8a4 49%,#e09a39 66%,#fff5ce);display:grid;place-items:center;color:#fff4cd;font-size:4vh;box-shadow:0 4px 12px #6004;z-index:2}i{position:absolute;left:45%;width:10%;height:13%;top:-5%;background:#ffcf74;clip-path:polygon(0 0,50% 17%,100% 0,50% 100%);z-index:3}i:after{content:'';position:absolute;inset:6%;clip-path:inherit;background:#a9081c}
+button{cursor:pointer;background:none;border:0;font:inherit;color:inherit}button:disabled{opacity:.5;cursor:default}.primary{background:var(--red);color:white;padding:17px 38px;border-radius:40px;font-weight:bold;font-size:18px;box-shadow:0 4px #980d21}.primary:hover{background:#b80823}aside,dialog{background:white;border:1px solid #f1e4d8;border-radius:28px;padding:28px;box-shadow:0 12px 40px #8045130c}h2{font-size:30px;color:#351e24}section b{background:#fff1ed;color:var(--red);padding:8px 14px;border-radius:30px}ol{padding:0;margin:16px 0}li{height:clamp(38px,5.6vh,60px);border-top:1px solid #f4ece5;gap:12px}li span{font-variant-numeric:tabular-nums;color:#af9083}li b{flex:1;color:#3b2529;font-size:16px}li.active{color:var(--red);font-weight:bold}footer button{padding:7px 0;color:#992333}dialog{text-align:center;padding:42px;width:420px;color:#412328}dialog::backdrop{background:#30141b77;backdrop-filter:blur(5px)}dialog h2{margin:18px auto}dialog button{margin-top:24px}#avatar{background:#fff0dd;border-radius:50%;width:80px;margin:auto auto 20px;line-height:80px;color:var(--red);font-size:32px;font-weight:bold}
+body{background:#f6faf1;color:#163f32;--red:#11744b}header,li{border-color:#dbe8da}aside,dialog{border-color:#dfebdd;box-shadow:0 12px 40px #214c2810}h2,li b{color:#143d2f}small,footer,aside,li span{color:#607767}footer button{color:#11744b}section b,#avatar{background:#e5f6cd}.primary{box-shadow:0 4px #094831}.primary:hover{background:#095d3a}#rim{width:min(49vh,38vw,505px);margin:28px auto 16px;background:conic-gradient(#cef08a,#f3ffda,#86bf48,#e2ffa3,#95cf53,#ecffd2,#98d557,#cef08a);box-shadow:0 5px #69a337,0 13px 25px #194e2633,inset 0 0 0 3px #ebffd4}#rim:before{box-shadow:inset 0 0 20px #154a302b}#rim:after{content:'KJ';font:bold italic 3vh Arial;color:white;background:radial-gradient(circle,#19865b 27%,#08613e 49%,#eaffbc 51%,#a7d96e 70%)}i{background:#fff}i:after{background:#ff714d}#feed{height:74px;display:grid;align-content:center;gap:4px;margin-bottom:8px}#person{font-size:22px;font-weight:bold}#person.run{animation:roll .18s infinite}@keyframes roll{from{transform:translateY(6px);opacity:.4}to{transform:translateY(-3px)}}#feed small{font-size:13px}h1{font-size:clamp(34px,3.8vw,52px)}article p{margin-top:5px}
+#settings{border:1px solid #bed3bd;border-radius:22px;padding:10px 18px;color:#12603f}#editor{width:540px;padding:26px}#fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px auto}label{display:flex;align-items:center;gap:8px}input{width:100%;min-width:0;padding:11px;border:1px solid #c8dcca;border-radius:10px;font:inherit;color:#143d2f}li em{max-width:48%;overflow-wrap:anywhere;font-style:normal;text-align:right}dialog{overflow-wrap:anywhere}#feed small{font-size:14px}button:hover{filter:brightness(.91)}@media(max-width:850px){main{grid-template-columns:1fr;gap:32px}#rim{width:min(80vw,440px)}header{flex-wrap:wrap;height:auto;gap:12px;padding:16px 0}header small{order:4;width:100%}aside{padding:16px}li{min-height:54px;height:auto}#fields{grid-template-columns:1fr}#editor{padding:16px}#editor button{padding:12px}strong{width:100%}}</style>
+<header><strong>Kapusta Junior</strong><small>Репетиция · Имитация проверки ВК</small><button id="settings">Настроить подарки</button><button id="reset">Начать заново</button></header>
+<main><article><h1>Колесо фортуны</h1><p id="status"></p><div id="rim"><canvas width="1400" height="1400"></canvas><i></i></div><div id="feed"><small id="phase"></small><div id="person"></div></div><button class="primary" id="spin">Крутить колесо фортуны</button></article>
+<aside><section><h2>Победители</h2><b id="score"></b></section><ol></ol><footer><span id="left"></span><button id="save">Скачать итоги</button></footer></aside></main>
+<dialog><div id="avatar"></div><small id="gift"></small><h2></h2><small>Тестовый профиль · ВКонтакте не подключён</small><br><button class="primary" id="close">Закрыть</button></dialog>
+<dialog id="editor"><form><h2>Подарки партнёров</h2><p>До 24 символов на сектор</p><div id="fields"></div><section><button type="button" id="cancel">Отмена</button><button class="primary">Сохранить</button></section></form></dialog><script>
+const $=s=>document.querySelector(s), names='Анна Соколова,Олег Орлов,Вера Котова,Ирина Лукина,Алина Власова,Иван Зотов,Мария Волкова,Яна Миронова,Лев Попов,Ольга Егорова,Елена Павлова,Антон Белов,Дарья Громова,Кира Морозова,Роман Лапин,Инна Жукова'.split(','), key='kj-gifts-v2',canvas=$('canvas'),ctx=canvas.getContext('2d'),modal=$('dialog')
+let prizes=[],wins=[],pool=[],busy=false
+try{wins=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
+let titles=Array.from({length:11},(_,i)=>'Подарок № '+(i+1))
+try{titles=JSON.parse(localStorage.getItem('labels'))||titles}catch{}
+const titleOf=id=>titles[id-1]
+$('#settings').onclick=()=>{
+if(busy||wins.length)return
+$('#fields').replaceChildren()
+titles.forEach((v,i)=>{let l=document.createElement('label');l.textContent=i+1;let input=document.createElement('input');input.required=true;input.maxLength=24;input.value=v;input.oninput=()=>input.setCustomValidity('');l.append(input);$('#fields').append(l)})
+$('#editor').showModal()}
+$('#cancel').onclick=()=>$('#editor').close()
+$('form').onsubmit=e=>{e.preventDefault();let fields=[...document.querySelectorAll('input')];for(let f of fields)if(!f.value.trim()||/^[=+@-]/.test(f.value.trim())){f.setCustomValidity('Начните название с буквы или цифры');f.reportValidity();return}
+titles=fields.map(f=>f.value.trim());try{localStorage.setItem('labels',JSON.stringify(titles))}catch{$('header small').textContent='Репетиция · Без сохранения'}$('#editor').close();render()}
+function persist(){try{localStorage.setItem(key,JSON.stringify(wins))}catch{$('header small').textContent='Репетиция · Без сохранения'}}
+function render(){
+let n=wins.length
+$('#settings').disabled=!!n
+$('#settings').title=n?'Изменить подарки можно после сброса репетиции':''
+pool=names.filter(x=>!wins.some(w=>w.name===x))
+prizes=Array.from({length:11},(_,i)=>i+1).filter(id=>!wins.some(w=>w.id===id))
+$('#phase').textContent=n===11?'Итоги':'Участники · демо'
+$('#person').textContent=n===11?'11 победителей':pool[0]
+$('#score').textContent=n+' из 11'
+$('#status').textContent=n===11?'Все подарки разыграны':'Подарки от партнёров'
+$('#left').textContent='Осталось участников — '+pool.length
+$('#spin').disabled=n===11
+$('#spin').textContent=n===11?'Розыгрыш завершён':'Крутить колесо фортуны'
+$('#reset').disabled=$('#save').disabled=!n
+$('ol').replaceChildren()
+for(let j=0;j<11;j++){
+let row=document.createElement('li')
+row.className=''
+row.innerHTML='<span>'+String(j+1).padStart(2,'0')+'</span><b></b>'+'<em></em>'
+row.querySelector('em').textContent=wins[j]?titleOf(wins[j].id):''
+row.querySelector('b').textContent=wins[j]?.name||'—'
+$('ol').append(row)}
+ctx.clearRect(0,0,1400,1400)
+let a=2*Math.PI/(prizes.length||1)
+;(prizes.length?prizes:['Финал']).forEach((id,j)=>{
+ctx.save();ctx.translate(700,700);ctx.rotate(j*a-Math.PI/2)
+ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,701,-a/2,a/2+.001);ctx.fillStyle=j%2?'#effad9':j===prizes.length-1?'#12563d':'#178653';ctx.fill()
+ctx.fillStyle=j%2?'#12603f':'white';ctx.font='bold 48px Arial';ctx.textAlign='center';ctx.textBaseline='middle';let t=prizes.length?titleOf(id):'Финал';if(t.length>13){let p=Math.ceil(t.length/2);for(let i=0;i<5;i++){if(t[p+i]===' '){p+=i;break}if(t[p-i]===' '){p-=i;break}}ctx.font='bold 40px Arial';ctx.fillText(t.slice(0,p),458,-23,375);ctx.fillText(t.slice(p).trim(),458,23,375)}else ctx.fillText(t,458,0,388);ctx.restore()})
+}
+function choose(n){let u=new Uint32Array(1);do{crypto.getRandomValues(u)}while(u[0]>=Math.floor(4294967296/n)*n);return u[0]%n}
+$('#spin').onclick=async()=>{
+if(busy||wins.length>=11)return
+busy=true;$('#settings').disabled=true;$('#spin').disabled=$('#reset').disabled=$('#save').disabled=true
+let j=choose(prizes.length),name=pool[choose(pool.length)],id=prizes[j]
+$('#status').textContent='Выбираем подарок'
+$('#phase').textContent='Сверяем комментарии · демо'
+$('#person').className='run'
+let k=0,timer=setInterval(()=>{$('#person').textContent=pool[++k%pool.length];if(k===8)$('#phase').textContent='Проверяем подписки · демо';if(k===17)$('#phase').textContent='Выбираем победителя · демо'},180)
+wins.push({name,id});persist()
+let anim=canvas.animate([{transform:'rotate(0deg)'},{transform:'rotate('+(1800-j*360/prizes.length)+'deg)'}],{duration:matchMedia('(prefers-reduced-motion: reduce)').matches?100:4100,easing:'cubic-bezier(.15,.55,.12,1)',fill:'forwards'})
+await anim.finished
+clearInterval(timer);$('#person').className='';$('#person').textContent=name;$('#phase').textContent='Победитель';$('#status').textContent=titleOf(id)
+$('#avatar').textContent=name.split(' ').map(x=>x[0]).join('')
+$('#gift').textContent=titleOf(id)+' получает'
+$('dialog h2').textContent=name
+modal.onclose=()=>{anim.cancel();busy=false;render()}
+modal.showModal()}
+$('#close').onclick=()=>modal.close()
+$('#reset').onclick=()=>{if(!busy&&confirm('Очистить результаты репетиции?')){wins=[];persist();render()}}
+$('#save').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeffПодарок;Победитель\r\n'+wins.map(x=>'"'+titleOf(x.id).replaceAll('"','""')+'";'+x.name).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='Kapusta-demo.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+render()
+</script></html>
+
